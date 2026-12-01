@@ -104,6 +104,7 @@ public class GopiChand {
 
 | Day | Project | Stack | Links |
 |:---:|---|---|---|
+| 8 | 🎨 **ChromaMix**: color matching game with RGB sliders | HTML · CSS · JavaScript · node:test | [Play](https://gopichandreddy007.github.io/color-match-game/) · [Code](https://github.com/gopichandreddy007/color-match-game) |
 | 7 | 📋 **Flowboard**: Kanban board with drag & drop, undo/redo | React · TypeScript · Zustand · dnd-kit | [Live](https://gopichandreddy007.github.io/kanban-board/) · [Code](https://github.com/gopichandreddy007/kanban-board) |
 | 6 | 🧠 **QuizMaster**: trivia quiz with timer, 50:50 & high scores | React · TypeScript · TanStack Query · Testing Library | [Live](https://gopichandreddy007.github.io/quiz-app/) · [Code](https://github.com/gopichandreddy007/quiz-app) |
 | 5 | 🍅 **Focus Tracker**: Pomodoro timer + habit streaks | React · TypeScript · Tailwind · Vitest | [Live](https://gopichandreddy007.github.io/focus-tracker/) · [Code](https://github.com/gopichandreddy007/focus-tracker) |
