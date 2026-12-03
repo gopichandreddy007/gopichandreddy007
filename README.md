@@ -1,19 +1,20 @@
 <!-- Header banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Gopi%20Chand%20Reddy%20Marella&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20Java%20%E2%80%A2%20Spring%20Boot%20%E2%80%A2%20Cloud&descAlignY=58&descSize=18&animation=fadeIn" alt="Gopi Chand Reddy Marella" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Gopi%20Chand%20Reddy%20Marella&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Software%20Engineer%20%E2%80%A2%20Java%20%E2%80%A2%20.NET%20%E2%80%A2%20React%20%E2%80%A2%20Cloud&descAlignY=58&descSize=18&animation=fadeIn" alt="Gopi Chand Reddy Marella" />
 </p>
 
 <!-- Typing animation -->
 <p align="center">
   <a href="https://github.com/gopichandreddy007">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=36BCF7&center=true&vCenter=true&width=650&lines=Software+Engineer+%40+JPMorgan+Chase+%F0%9F%92%B3;Java+%2B+Spring+Boot+%2B+Kafka+microservices+%E2%98%95;Building+systems+that+move+2M%2B+transactions+a+day;AWS+Certified+Developer+%E2%80%93+Associate+%E2%98%81%EF%B8%8F;Shipping+a+new+project+every+day+%F0%9F%9A%80" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=36BCF7&center=true&vCenter=true&width=700&lines=Full+Stack+Engineer+%40+Cardinal+Health+%F0%9F%8F%A5;Ex-Goldman+Sachs+%E2%80%A2+Ex-eBay;Java+%2F+Spring+Boot+%2B+.NET+Core+%2B+React+%2F+Angular;Shipping+on+Azure+%26+AWS+%E2%98%81%EF%B8%8F;Building+a+new+project+every+day+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/gopi-chand-reddy-marella-2193591aa"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:reddygopichand294@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:gcreddy.marella@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://img.shields.io/badge/Location-Kansas%2C%20USA-2c5364?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Kansas, USA" />
+  <img src="https://img.shields.io/badge/Open%20to-Full%20Stack%20roles-2ea44f?style=for-the-badge" alt="Open to Full Stack roles" />
 </p>
 
 ---
@@ -23,18 +24,20 @@
 ```java
 public class GopiChand {
 
-    String role       = "Software Engineer @ JPMorgan Chase";
-    int    experience = 4; // years, building banking & lending platforms
+    String role       = "Full Stack Software Engineer @ Cardinal Health";
+    String previously = "Goldman Sachs · eBay";
+    int    experience = 5; // years across healthcare, fintech & e-commerce
     String location   = "Kansas, USA";
 
-    String[] backend  = {"Java 17", "Spring Boot 3", "Apache Kafka", "Microservices", "REST APIs"};
-    String[] frontend = {"Angular", "React", "TypeScript"};
-    String[] data     = {"PostgreSQL", "Oracle", "MongoDB", "Redis"};
-    String[] cloud    = {"AWS (EKS, EC2, S3, RDS)", "Docker", "Kubernetes", "Jenkins"};
+    String[] frontend = {"React", "Angular", "TypeScript", "Redux", "Tailwind CSS"};
+    String[] backend  = {"Java", "Spring Boot", "C#", ".NET Core", "Node.js", "REST", "GraphQL"};
+    String[] cloud    = {"Azure (Functions, App Services, AD, DevOps)", "AWS (EC2, Lambda, API Gateway, S3)"};
+    String[] data     = {"SQL Server", "PostgreSQL", "MySQL", "MongoDB"};
+    String[] devops   = {"Docker", "Kubernetes", "Jenkins", "GitHub Actions"};
 
-    String currentFocus = "Real-time card processing, fraud detection & event-driven systems";
+    String currentFocus = "AI-powered document processing in clinical workflows";
     String sideQuest    = "Building and shipping one project every single day";
-    String funFact      = "I care about the 99.9% and the 0.1%";
+    String caresAbout   = "Fast queries, clean code, and APIs that don't fall over";
 }
 ```
 
@@ -42,33 +45,33 @@ public class GopiChand {
 
 <table align="center">
   <tr>
-    <td align="center" width="25%"><h2>2M+</h2><sub>card transactions a day handled by services I build</sub></td>
-    <td align="center" width="25%"><h2>+30%</h2><sub>processing throughput after moving events onto Kafka</sub></td>
-    <td align="center" width="25%"><h2>35%</h2><sub>faster PostgreSQL queries on ledger & reconciliation</sub></td>
-    <td align="center" width="25%"><h2>99.9%</h2><sub>availability on Amazon EKS through peak periods</sub></td>
+    <td align="center" width="25%"><h2>&lt;40s</h2><sub>clinical report generation after SQL rewrites & index redesign</sub></td>
+    <td align="center" width="25%"><h2>−30%</h2><sub>transaction latency on Goldman Sachs banking platforms</sub></td>
+    <td align="center" width="25%"><h2>+40%</h2><sub>SQL Server performance from stored procedure & plan tuning</sub></td>
+    <td align="center" width="25%"><h2>−30%</h2><sub>page load time on eBay customer-facing pages</sub></td>
   </tr>
 </table>
 
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,kafka,nodejs,ts,js,angular,react,html,css,tailwind,vite&perline=12" alt="Languages and frameworks" />
+  <img src="https://skillicons.dev/icons?i=java,spring,cs,dotnet,nodejs,ts,js,react,angular,redux,html,css,tailwind&perline=13" alt="Languages and frameworks" />
   <br/><br/>
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,aws,docker,kubernetes,jenkins,maven,git,github,githubactions,postman&perline=12" alt="Data, cloud and tools" />
+  <img src="https://skillicons.dev/icons?i=azure,aws,docker,kubernetes,jenkins,githubactions,postgres,mysql,mongodb,graphql,git,postman,maven&perline=13" alt="Cloud, data and tools" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/JUnit%205-25A162?style=flat-square&logo=junit5&logoColor=white" />
-  <img src="https://img.shields.io/badge/Mockito-78A641?style=flat-square" />
-  <img src="https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white" />
-  <img src="https://img.shields.io/badge/Spring%20Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" />
+  <img src="https://img.shields.io/badge/Entity%20Framework-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/Azure%20Functions-0062AD?style=flat-square&logo=azurefunctions&logoColor=white" />
+  <img src="https://img.shields.io/badge/Azure%20DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white" />
+  <img src="https://img.shields.io/badge/Azure%20AD-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" />
   <img src="https://img.shields.io/badge/OAuth2%20%2F%20JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" />
-  <img src="https://img.shields.io/badge/Resilience4j-2C5364?style=flat-square" />
-  <img src="https://img.shields.io/badge/Oracle%20PL%2FSQL-F80000?style=flat-square&logo=oracle&logoColor=white" />
-  <img src="https://img.shields.io/badge/ELK%20Stack-005571?style=flat-square&logo=elastic&logoColor=white" />
-  <img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white" />
-  <img src="https://img.shields.io/badge/Zustand-443E38?style=flat-square" />
-  <img src="https://img.shields.io/badge/TanStack%20Query-FF4154?style=flat-square&logo=reactquery&logoColor=white" />
+  <img src="https://img.shields.io/badge/JUnit-25A162?style=flat-square&logo=junit5&logoColor=white" />
+  <img src="https://img.shields.io/badge/NUnit-6DB33F?style=flat-square" />
+  <img src="https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cypress-17202C?style=flat-square&logo=cypress&logoColor=white" />
+  <img src="https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white" />
   <img src="https://img.shields.io/badge/Swagger%20%2F%20OpenAPI-85EA2D?style=flat-square&logo=swagger&logoColor=black" />
 </p>
 
@@ -76,25 +79,31 @@ public class GopiChand {
 
 | | Role | Company | When |
 |---|---|---|---|
-| 💳 | **Software Engineer** | JPMorgan Chase · Kansas, USA | Jan 2025 – Present |
-| 🏦 | **Software Development Engineer** | Deloitte · India | Jul 2021 – Dec 2023 |
+| 🏥 | **Full Stack Software Engineer** | Cardinal Health | Jun 2025 – Present |
+| 🏦 | **Full Stack Developer** | Goldman Sachs | May 2024 – Jan 2025 |
+| 🛒 | **Software Engineer (Full Stack)** | eBay | Feb 2021 – Nov 2023 |
 
 <details>
-<summary><b>What I work on</b></summary>
+<summary><b>What I've built</b></summary>
 <br/>
 
-**JPMorgan Chase**: real-time credit card processing (authorization, settlement, fraud detection)
-- Java 17 + Spring Boot 3 microservices handling **2M+ transactions/day**
-- Event-driven flows between fraud, payment and ledger services on **Apache Kafka** (+30% throughput)
-- Secure, versioned REST APIs with **OAuth2/JWT**
-- **Resilience4j** circuit breakers + **ELK** structured logging with correlation IDs
-- Docker + **Amazon EKS** with autoscaling and rolling deploys (99.9% availability)
+**Cardinal Health**: AI-enabled healthcare apps on React, Spring Boot & Azure
+- AI-powered document processing in clinical workflows with **Azure Functions** + Spring Boot REST APIs
+- Cut clinical report generation to **under 40 seconds** by rewriting SQL and redesigning indexes
+- **30% faster** app responsiveness; asynchronous, fault-tolerant microservices for patient workflows
+- Shared **React component library** and API libraries used across multiple healthcare apps
+- **Azure AD, OAuth 2.0, JWT**; Azure DevOps CI/CD with Docker; Azure Monitor + App Insights
 
-**Deloitte**: loan origination and underwriting platforms
-- Eligibility, credit assessment and approval logic in Java + Spring Boot
-- **15+ REST APIs** integrating credit bureaus and third-party financial services
-- Loan officer dashboards in **Angular & React**, Node.js services on MongoDB + Redis
-- Oracle PL/SQL tuning (~25% faster) and **Spring Security RBAC**
+**Goldman Sachs**: internal banking platforms on Angular & .NET Core (C#)
+- Redesigned REST APIs and services, cutting transaction latency **30%** for thousands of internal users
+- Tuned SQL Server stored procedures, indexes and execution plans for **40%** better performance
+- Microservices on **AWS EC2 + API Gateway + Lambda** for distributed transaction processing
+- Reusable Angular modules, real-time financial dashboards, Jenkins CI/CD, NUnit + Selenium
+
+**eBay**: customer-facing e-commerce on React, Java & Spring Boot
+- **30% faster** page loads through React performance work
+- Spring Boot services for catalog, orders, payments and inventory
+- **35% lower** database response time via SQL tuning on high-volume transactional paths
 
 </details>
 
@@ -124,14 +133,10 @@ public class GopiChand {
   <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=gopichandreddy007&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" />
 </p>
 
-## 🎓 Education & Certifications
-
-<p align="center">
-  <img src="https://img.shields.io/badge/AWS%20Certified-Developer%20%E2%80%93%20Associate-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Certified Developer – Associate" />
-</p>
+## 🎓 Education
 
 - 🎓 **M.S. in Computer Science**, University of Central Missouri, USA
-- 🎓 **B.Tech in Computer Science & Engineering**, Anil Neerukonda Institute of Technology and Sciences, India
+- 🎓 **B.Tech in Computer Science**, Anil Neerukonda Institute of Technology and Sciences (ANITS), India
 
 ---
 
