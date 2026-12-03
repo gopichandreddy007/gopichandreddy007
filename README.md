@@ -122,17 +122,6 @@ public class GopiChand {
 | 2 | 🌤️ **Weather App**: forecast, geolocation, °C/°F | JavaScript · Open-Meteo API | [Live](https://gopichandreddy007.github.io/weather-app/) · [Code](https://github.com/gopichandreddy007/weather-app) |
 | 1 | 📝 **Notes App**: full stack CRUD with search | Node.js · Express · REST API | [Code](https://github.com/gopichandreddy007/notes-app) |
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://streak-stats.demolab.com?user=gopichandreddy007&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gopichandreddy007&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=gopichandreddy007&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" />
-</p>
-
 ## 🎓 Education
 
 - 🎓 **M.S. in Computer Science**, University of Central Missouri, USA
